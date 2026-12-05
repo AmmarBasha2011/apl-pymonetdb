@@ -1,0 +1,20 @@
+{
+  "name": "pymonetdb",
+  "package": "pymonetdb",
+  "version": "1.0.0",
+  "title": "مكتبة pymonetdb — مكتبة pymonetdb للغة APL للغة APL",
+  "description": "مكتبة pymonetdb للغة APL. كلمات عربية للغة APL تلف حزمة pymonetdb.",
+  "entry": "pymonetdb_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pymonetdb"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pymonetdb"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pymonetdb"
+}
