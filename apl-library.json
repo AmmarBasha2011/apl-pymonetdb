@@ -3,7 +3,7 @@
  "package": "pymonetdb",
  "version": "1.0.0",
  "title": "مكتبة pymonetdb للغة APL",
- "description": "مكتبة pymonetdb للغة APL. كلمات عربية للغة APL تلف حزمة pymonetdb.",
+ "description": "الاتصال بقواعد MonetDB بأسماء عربية: المؤشّرات والتنميط ونقل الملفات.",
  "entry": "pymonetdb_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
